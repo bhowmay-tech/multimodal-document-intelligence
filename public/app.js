@@ -1,0 +1,3 @@
+async function load(){document.getElementById('doc').value=(await (await fetch('/api/sample')).json()).text;run();}
+async function run(){const d=await (await fetch('/api/parse',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({document:document.getElementById('doc').value})})).json();document.getElementById('dt').textContent=d.docType;document.getElementById('fc').textContent=d.fieldCount;document.getElementById('tc').textContent=d.tableCount;document.getElementById('json').textContent=JSON.stringify(d,null,2);}
+document.getElementById('btn').onclick=run;load();

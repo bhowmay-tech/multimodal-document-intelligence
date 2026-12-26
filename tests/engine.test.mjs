@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { parseDocument, SAMPLE_INVOICE } from '../src/engine.mjs';
+test('classifies invoice and normalizes line-item table', () => { const r = parseDocument(SAMPLE_INVOICE); assert.equal(r.docType, 'Invoice'); assert.equal(r.tables[0].rows.length, 3); assert.equal(r.fields['Total'], '₹13,570'); });

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Multimodal Document Intelligence Platform — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MAJOR 04 · Document AI</div>
+        <h1>Multimodal Document Intelligence Platform</h1>
+        <p class="subtitle">Classify layouts, extract key-value fields, and convert tables to normalized JSON.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card"><h2>Raw Document</h2><textarea id="doc" style="min-height:260px;font-family:ui-monospace,monospace"></textarea><div class="row"><button id="btn">Extract Structure</button></div></section>
+          <section class="card"><h2>Normalized Output</h2><div class="grid-3" style="margin-bottom:12px"><div class="kpi"><div class="val" id="dt">—</div><div class="lbl">Doc Type</div></div><div class="kpi"><div class="val" id="fc">—</div><div class="lbl">Fields</div></div><div class="kpi"><div class="val" id="tc">—</div><div class="lbl">Tables</div></div></div><pre id="json"></pre></section>
+        </div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · multimodal-document-intelligence</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
